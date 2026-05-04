@@ -1,15 +1,52 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <project version="4">
+  <component name="AutoImportSettings">
+    <option name="autoReloadType" value="SELECTIVE" />
+  </component>
   <component name="ChangeListManager">
     <list default="true" id="6edd5594-1917-447b-b6d2-c40cf95ca757" name="Changes" comment="">
+      <change afterPath="$PROJECT_DIR$/src/basic/AcceptNumberPrint.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/basic/AcceptString.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/basic/AreaOfTriangle.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/basic/AreaPerimeter.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/basic/CompoudInterest.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/basic/HasNextUse.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/basic/ReadChar.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/conditionals/ElectricityBill.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/conditionals/LeapYear.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/conditionals/ShopDiscount.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/conditionals/WeekDay.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/loops/AutomorphicNumber.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/loops/Demo.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/loops/DigitSeparationTechnique.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/loops/FactorialNum.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/loops/FactorialWithBigInt.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/loops/FibonacciSeries.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/loops/LoopOverflow.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/loops/NNaturalNum.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/loops/NTimpesPrinting.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/loops/PalindromeNumber.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/loops/PrimeNumber.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/loops/ReverseTheNumber.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/loops/SingleDigit.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/loops/StrongNumber.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/loops/SumOfDigit.java" afterDir="false" />
+      <change afterPath="$PROJECT_DIR$/src/loops/SumOfFirstNNum.java" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/misc.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/misc.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/.idea/vcs.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/vcs.xml" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/.idea/workspace.xml" beforeDir="false" afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
+      <change beforePath="$PROJECT_DIR$/out/production/Java_Codes/Demo.class" beforeDir="false" afterPath="$PROJECT_DIR$/out/production/Java_Codes/Demo.class" afterDir="false" />
       <change beforePath="$PROJECT_DIR$/src/Demo.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/Demo.java" afterDir="false" />
-      <change beforePath="$PROJECT_DIR$/src/Questions.java" beforeDir="false" afterPath="$PROJECT_DIR$/src/Questions.java" afterDir="false" />
     </list>
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
     <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
     <option name="LAST_RESOLUTION" value="IGNORE" />
+  </component>
+  <component name="CopilotPersistence">
+    <persistenceIdMap>
+      <entry key="_F:/Java_Codes" value="2jiIhDfiCd2TLsce3pl2bLO2RCc" />
+    </persistenceIdMap>
   </component>
   <component name="FileTemplateManagerImpl">
     <option name="RECENT_TEMPLATES">
@@ -21,32 +58,167 @@
   <component name="Git.Settings">
     <option name="RECENT_GIT_ROOT_PATH" value="$PROJECT_DIR$" />
   </component>
+  <component name="GitHubPullRequestSearchHistory">{
+  &quot;lastFilter&quot;: {
+    &quot;state&quot;: &quot;OPEN&quot;,
+    &quot;assignee&quot;: &quot;Wanijya&quot;
+  }
+}</component>
+  <component name="GitToolBoxStore">
+    <option name="recentBranches">
+      <RecentBranches>
+        <option name="branchesForRepo">
+          <list>
+            <RecentBranchesForRepo>
+              <option name="branches">
+                <list>
+                  <RecentBranch>
+                    <option name="branchName" value="basics" />
+                    <option name="lastUsedInstant" value="1776495491" />
+                  </RecentBranch>
+                  <RecentBranch>
+                    <option name="branchName" value="main" />
+                    <option name="lastUsedInstant" value="1776495490" />
+                  </RecentBranch>
+                </list>
+              </option>
+              <option name="repositoryRootUrl" value="file://$PROJECT_DIR$" />
+            </RecentBranchesForRepo>
+          </list>
+        </option>
+      </RecentBranches>
+    </option>
+  </component>
+  <component name="GithubPullRequestsUISettings">{
+  &quot;selectedUrlAndAccountId&quot;: {
+    &quot;url&quot;: &quot;https://github.com/Wanijya/Java_Codes.git&quot;,
+    &quot;accountId&quot;: &quot;a6544a49-c57c-492b-87db-81a4784b1cde&quot;
+  }
+}</component>
   <component name="MarkdownSettingsMigration">
     <option name="stateVersion" value="1" />
   </component>
+  <component name="ProjectColorInfo">{
+  &quot;associatedIndex&quot;: 6
+}</component>
   <component name="ProjectId" id="2jiIhDfiCd2TLsce3pl2bLO2RCc" />
-  <component name="ProjectLevelVcsManager" settingsEditedManually="true" />
   <component name="ProjectViewState">
     <option name="hideEmptyMiddlePackages" value="true" />
     <option name="showLibraryContents" value="true" />
   </component>
   <component name="PropertiesComponent">{
   &quot;keyToString&quot;: {
+    &quot;Application.AcceptNumberPrint.executor&quot;: &quot;Run&quot;,
+    &quot;Application.AcceptString.executor&quot;: &quot;Run&quot;,
+    &quot;Application.AreaOfTriangle.executor&quot;: &quot;Run&quot;,
+    &quot;Application.AreaPerimeter.executor&quot;: &quot;Run&quot;,
+    &quot;Application.AutomorphicNumber.executor&quot;: &quot;Run&quot;,
+    &quot;Application.CompoudInterest.executor&quot;: &quot;Run&quot;,
+    &quot;Application.Demo.executor&quot;: &quot;Run&quot;,
+    &quot;Application.ElectricityBill.executor&quot;: &quot;Run&quot;,
+    &quot;Application.FactorialNum.executor&quot;: &quot;Run&quot;,
+    &quot;Application.FactorialWithBigInt.executor&quot;: &quot;Run&quot;,
+    &quot;Application.FibonacciSeries.executor&quot;: &quot;Run&quot;,
+    &quot;Application.HasNextUse.executor&quot;: &quot;Run&quot;,
+    &quot;Application.InputQ.executor&quot;: &quot;Run&quot;,
+    &quot;Application.LeapYear.executor&quot;: &quot;Run&quot;,
+    &quot;Application.LoopOverflow.executor&quot;: &quot;Run&quot;,
+    &quot;Application.NNaturalNum.executor&quot;: &quot;Run&quot;,
+    &quot;Application.NTimpesPrinting.executor&quot;: &quot;Run&quot;,
+    &quot;Application.PalindromeNumber.executor&quot;: &quot;Run&quot;,
+    &quot;Application.PrimeNumber.executor&quot;: &quot;Run&quot;,
+    &quot;Application.ReadChar.executor&quot;: &quot;Run&quot;,
+    &quot;Application.ReverseTheNumber.executor&quot;: &quot;Run&quot;,
+    &quot;Application.ShopDiscount.executor&quot;: &quot;Run&quot;,
+    &quot;Application.SingleDigit.executor&quot;: &quot;Run&quot;,
+    &quot;Application.StrongNumber.executor&quot;: &quot;Run&quot;,
+    &quot;Application.SumOfDigit.executor&quot;: &quot;Run&quot;,
+    &quot;Application.SumOfFirstNNum.executor&quot;: &quot;Run&quot;,
+    &quot;Application.WeekDay.executor&quot;: &quot;Run&quot;,
+    &quot;Application.loops.Demo.executor&quot;: &quot;Run&quot;,
     &quot;RunOnceActivity.OpenProjectViewOnStart&quot;: &quot;true&quot;,
-    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;
+    &quot;RunOnceActivity.ShowReadmeOnStart&quot;: &quot;true&quot;,
+    &quot;RunOnceActivity.git.unshallow&quot;: &quot;true&quot;,
+    &quot;git-widget-placeholder&quot;: &quot;basics&quot;,
+    &quot;project.structure.last.edited&quot;: &quot;Project&quot;,
+    &quot;project.structure.proportion&quot;: &quot;0.0&quot;,
+    &quot;project.structure.side.proportion&quot;: &quot;0.0&quot;,
+    &quot;settings.editor.selected.configurable&quot;: &quot;preferences.pluginManager&quot;
   }
 }</component>
-  <component name="RunManager">
-    <configuration name="Demo" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
-      <option name="MAIN_CLASS_NAME" value="Demo" />
+  <component name="RunManager" selected="Application.AutomorphicNumber">
+    <configuration name="AutomorphicNumber" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
+      <option name="MAIN_CLASS_NAME" value="loops.AutomorphicNumber" />
       <module name="Java_Codes" />
+      <extension name="coverage">
+        <pattern>
+          <option name="PATTERN" value="loops.*" />
+          <option name="ENABLED" value="true" />
+        </pattern>
+      </extension>
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="FibonacciSeries" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
+      <option name="MAIN_CLASS_NAME" value="loops.FibonacciSeries" />
+      <module name="Java_Codes" />
+      <extension name="coverage">
+        <pattern>
+          <option name="PATTERN" value="loops.*" />
+          <option name="ENABLED" value="true" />
+        </pattern>
+      </extension>
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="PalindromeNumber" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
+      <option name="MAIN_CLASS_NAME" value="loops.PalindromeNumber" />
+      <module name="Java_Codes" />
+      <extension name="coverage">
+        <pattern>
+          <option name="PATTERN" value="loops.*" />
+          <option name="ENABLED" value="true" />
+        </pattern>
+      </extension>
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="SingleDigit" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
+      <option name="MAIN_CLASS_NAME" value="loops.SingleDigit" />
+      <module name="Java_Codes" />
+      <extension name="coverage">
+        <pattern>
+          <option name="PATTERN" value="loops.*" />
+          <option name="ENABLED" value="true" />
+        </pattern>
+      </extension>
+      <method v="2">
+        <option name="Make" enabled="true" />
+      </method>
+    </configuration>
+    <configuration name="StrongNumber" type="Application" factoryName="Application" temporary="true" nameIsGenerated="true">
+      <option name="MAIN_CLASS_NAME" value="loops.StrongNumber" />
+      <module name="Java_Codes" />
+      <extension name="coverage">
+        <pattern>
+          <option name="PATTERN" value="loops.*" />
+          <option name="ENABLED" value="true" />
+        </pattern>
+      </extension>
       <method v="2">
         <option name="Make" enabled="true" />
       </method>
     </configuration>
     <recent_temporary>
       <list>
-        <item itemvalue="Application.Demo" />
+        <item itemvalue="Application.AutomorphicNumber" />
+        <item itemvalue="Application.FibonacciSeries" />
+        <item itemvalue="Application.SingleDigit" />
+        <item itemvalue="Application.StrongNumber" />
+        <item itemvalue="Application.PalindromeNumber" />
       </list>
     </recent_temporary>
   </component>
@@ -71,5 +243,13 @@
         </entry>
       </map>
     </option>
+  </component>
+  <component name="github-copilot-workspace">
+    <instructionFileLocations>
+      <option value=".github/instructions" />
+    </instructionFileLocations>
+    <promptFileLocations>
+      <option value=".github/prompts" />
+    </promptFileLocations>
   </component>
 </project>
